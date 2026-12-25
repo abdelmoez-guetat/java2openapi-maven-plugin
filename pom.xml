@@ -3,7 +3,7 @@
 
     <groupId>io.github.abdelmoez-guetat</groupId>
     <artifactId>java2openapi-maven-plugin</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1-SNAPSHOT</version>
     <packaging>maven-plugin</packaging>
 
     <name>java2openapi-maven-plugin</name>
@@ -33,7 +33,7 @@
         <connection>scm:git:git@github.com:abdelmoez-guetat/java2openapi-maven-plugin.git</connection>
         <developerConnection>scm:git:git@github.com:abdelmoez-guetat/java2openapi-maven-plugin.git</developerConnection>
         <url>https://github.com/abdelmoez-guetat/java2openapi-maven-plugin</url>
-        <tag>java2openapi-maven-plugin-1.0.0</tag>
+        <tag>HEAD</tag>
     </scm>
 
     <prerequisites>
